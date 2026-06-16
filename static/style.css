@@ -1,0 +1,22 @@
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Arial;
+    padding:20px;
+}
+
+input{
+    width:300px;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+}
+
+#chat{
+    background:white;
+    color:black;
+    padding:10px;
+    margin-top:20px;
+}

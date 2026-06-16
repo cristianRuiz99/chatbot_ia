@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chatbot IA</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Chatbot Empresarial</h1>
+
+    <input type="text" id="mensaje" placeholder="Escribe tu pregunta">
+    <button onclick="enviarMensaje()">Enviar</button>
+
+    <div id="chat"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
